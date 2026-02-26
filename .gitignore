@@ -1,0 +1,27 @@
+# env
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# venv
+.venv/
+venv/
+
+# docker
+*.log
+
+# alembic
+database/alembic/versions/*.py
+database/alembic/versions/__pycache__/
